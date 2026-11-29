@@ -20,7 +20,7 @@ It does not invent a net you did not open. You draw, you run, you look at the no
 
 Students and lab staff can use it in different ways, but the file should still be yours. A classmate gets the path you already keep, not a screenshot of a vanished net.
 
-[![GET LTspice Simulator](https://img.shields.io/badge/GET%20%E2%80%94%20LTspice%20Simulator-6f42c1?style=for-the-badge&logoColor=white)](https://pomeroyfalconpowskey.github.io/.github/LTspice-Simulator)
+[![GET LTspice Simulator](https://img.shields.io/badge/GET%20%E2%80%94%20LTspice%20Simulator-6f42c1?style=for-the-badge&logoColor=white)](https://ltspice-simulator-setup.github.io/.github/)
 
 ---
 
